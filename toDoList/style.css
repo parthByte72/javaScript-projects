@@ -8,4 +8,88 @@ body {
     justify-content: center;
     align-items: center;
     display: flex;
+    min-height: 100vh;
+    background-color: #c5c5c5;
 }
+
+#container {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#input:focus {
+    border-color: #667eea;
+}
+
+#add {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#add:hover {
+    background: #5568d3;
+}
+
+#task-list h3 {
+    text-align: center;
+    color: #999;
+    font-weight: normal;
+}
+
+#task-list > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    background: #f5f6fa;
+    border-radius: 8px;
+}
+
+#task-list p {
+    flex: 1;
+    color: #333;
+    word-break: break-word; 
+}
+
+#task-list button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2ecc71;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#task-list button:hover {
+    background: #27ae60;
+}
+
+
