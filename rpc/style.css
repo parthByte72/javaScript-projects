@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 560px;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* The three choice cards */
+.box {
+    flex: 1;
+    min-width: 120px;
+    background: #f1f3f9;
+    border-radius: 12px;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.box h1 {
+    padding: 28px 10px;          /* makes the whole card clickable */
+    text-align: center;
+    font-size: 1.4rem;
+    color: #2a5298;
+    cursor: pointer;
+    user-select: none;           /* stops text highlighting on fast clicks */
+}
+
+.box:hover {
+    background: #e2e8fb;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.box:active {
+    transform: translateY(0);
+}
+
+/* Result area */
+#play {
+    flex-basis: 100%;            /* takes the full row below the cards */
+    min-height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    background: #fafafa;
+    border: 2px dashed #ccd3ea;
+    border-radius: 12px;
+}
+
+#play {
+    white-space: pre-line;
+    text-align: center;
+    font-size: 1.3rem;   /* 1.8rem will be too big for two lines */
+}
